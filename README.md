@@ -17,6 +17,19 @@ Todas as versões: [Releases](https://github.com/rafaelcampos07/rtv-releases/rel
 
 ## Atualizações
 
-O RTV avisa sozinho quando sai uma versão nova. Toque em **Atualizar agora**.
+O RTV se atualiza sozinho: baixa a versão nova em segundo plano e instala quando você está nos menus.
 Na primeira vez, o Android pode pedir para permitir que o RTV instale apps: ative e volte.
-Você também pode verificar em **Configurações → Verificar atualizações**.
+Também dá para verificar em **Configurações → Verificar atualizações**.
+
+## Suporte
+
+Desenvolvido por **Rafael Campos**.
+Suporte pelo WhatsApp: **(34) 99839-4436** — https://wa.me/5534998394436
+
+## Aviso legal
+
+O RTV é somente uma plataforma de reprodução (player), como qualquer outro reprodutor de mídia.
+O aplicativo **não fornece, não hospeda, não vende e não distribui nenhum conteúdo**, canal, filme, série,
+lista ou sinal de TV. Todo o conteúdo exibido vem exclusivamente do servidor informado pelo próprio usuário,
+por meio das credenciais do seu provedor. O usuário é o único responsável pelo conteúdo que acessa e por ter
+os direitos necessários para assisti-lo.
