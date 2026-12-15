@@ -1,0 +1,27 @@
+# Todo dia: baixa as notas oficiais do IMDb e publica no branch "imdb" (usado pelo RTV da Roku).
+name: Notas do IMDb
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ratings:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/imdb_buckets.py
+      - name: Publicar no branch imdb (sem histórico, só a versão do dia)
+        run: |
+          cd out
+          git init -q -b imdb
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          date -u +%Y-%m-%dT%H:%MZ > updated.txt
+          git add -A
+          git commit -q -m "Notas do IMDb $(cat updated.txt)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" imdb
